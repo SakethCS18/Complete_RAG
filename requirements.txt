@@ -1,0 +1,7 @@
+dotenv
+sentence-transformers
+langchain-groq
+langchain-core
+python-dotenv
+langchain_text_splitters
+langchain_qdrant
